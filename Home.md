@@ -1,0 +1,41 @@
+# WatchAmp User Manual
+
+WatchAmp is a watchOS app for browsing a Plex music library and playing music directly from Apple Watch, with an iPhone companion app for setup, subscriptions, and help.
+
+Use this manual to install WatchAmp, connect to Plex, play music, manage downloads, and solve common setup or playback problems.
+
+## Quick Start
+
+1. Install WatchAmp on Apple Watch.
+2. Open the companion app on iPhone and review the setup guide.
+3. Sign in to Plex from the watch app using the PIN authentication flow.
+4. Select a reachable Plex server.
+5. Choose a music library.
+6. Connect Bluetooth headphones.
+7. Browse, search, download, or play music.
+
+## Manual
+
+- [Getting Started](Getting-Started)
+- [Watch App Manual](Watch-App-Manual)
+- [Companion App Guide](Companion-App-Guide)
+- [Playback and Downloads](Playback-and-Downloads)
+- [Troubleshooting](Troubleshooting)
+
+## What You Can Do With WatchAmp
+
+- Browse Plex music libraries from Apple Watch.
+- Search for artists, albums, tracks, and playlists.
+- Play music directly from Apple Watch.
+- Control playback from the Now Playing screen.
+- Use the queue to move through upcoming music.
+- Download music for offline or more reliable local playback.
+- Manage setup, subscriptions, and help from the iPhone companion app.
+
+## Playback Basics
+
+- Connect Bluetooth headphones before starting playback.
+- Use the Digital Crown or headphone controls for volume.
+- Keep Apple Watch connected to Wi-Fi or cellular when streaming.
+- Download music before leaving network coverage.
+- If a track does not start, try it again after the audio route is connected.
