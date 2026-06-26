@@ -18,9 +18,10 @@ Use this manual to install WatchAmp, connect to Plex, play music, manage downloa
 ## Manual
 
 - [Getting Started](Getting-Started)
-- [Watch App Manual](Watch-App-Manual)
+- [Pages and Controls](Pages-and-Controls)
 - [Companion App Guide](Companion-App-Guide)
-- [Playback and Downloads](Playback-and-Downloads)
+- [Playback, Transcoding, and Downloads](Playback,-Transcoding,-and-Downloads)
+- [Settings & Storage](Settings-&-Storage)
 - [Troubleshooting](Troubleshooting)
 
 ## What You Can Do With WatchAmp
