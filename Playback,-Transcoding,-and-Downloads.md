@@ -36,7 +36,6 @@ Some tracks may be prepared as a local playable file before playback. This can m
 <p align="center">
 <img alt="Settings_ExternalSpeaker_v2 1" src="https://github.com/user-attachments/assets/6eb4722d-cb21-4734-b7ef-87751e0cf6bf" /></p>
 
-
 Bluetooth headphones are recommended for music playback from Apple Watch. watchOS may require or strongly prefer a Bluetooth audio route for long-form audio. Not all Apple Watches support playback over their external speaker.
 
 If playback does not start:
