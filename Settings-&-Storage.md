@@ -18,6 +18,14 @@ If the user has access to more than one Plex Library, they can use this setting 
 
 Use the **Connect Headphones** button to activate watchOS's BlueTooth Connection screen.
 
+## Speaker Playback
+<p align="center">
+<img alt="Settings_ExternalSpeaker_v2 1" src="https://github.com/user-attachments/assets/6eb4722d-cb21-4734-b7ef-87751e0cf6bf" /></p>
+
+Enable this setting to play music on the Apple Watch's external speaker. 
+
+_NOTE: Not all Apple Watches support external speaker for music playback. If you do not hear audio, please try connecting a pair of Bluetooth headphones._
+
 ## Playback & Transcoding
 <p align="center">
 <img  alt="Settings_transcode_v2 1" src="https://github.com/user-attachments/assets/5a4152fc-d127-421e-942c-632cf4dc5e9e" /> <img alt="Settings_transcode_quality_v2 1" src="https://github.com/user-attachments/assets/7f6ac823-8fa2-42b6-89bf-0bc43829b713" /></p>
