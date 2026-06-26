@@ -1,5 +1,5 @@
 # WatchAmp User Manual
-<img width="256" height="256" alt="WatchAmpIconBlue-iOS-Default-1024x1024@1x" src="https://github.com/user-attachments/assets/106d63cc-fc9a-4a14-8654-89fd8bc6abcb" />
+<p align="center"><img width="256" height="256" alt="WatchAmpIconBlue-iOS-Default-1024x1024@1x" src="https://github.com/user-attachments/assets/106d63cc-fc9a-4a14-8654-89fd8bc6abcb" /></p>
 
 WatchAmp is a watchOS app for browsing a Plex music library and playing music directly from Apple Watch, with an iPhone companion app for setup, subscriptions, and help.
 
