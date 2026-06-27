@@ -57,7 +57,7 @@ Use Search when you know what you want to play.
 Search needs access to your Plex server. If you are offline, use Downloads instead.
 
 ### Header Controls:
-<p align="center"> <img width="416" height="124" alt="header_controls_2 1_search" src="https://github.com/user-attachments/assets/30ecf808-82a5-4134-bed2-498acc41a5b9" /></p>
+<p align="center"> <img alt="header_controls_2 1_search" src="https://github.com/user-attachments/assets/30ecf808-82a5-4134-bed2-498acc41a5b9" /></p>
 
 - Waveform Button, Top Left: Immediately return to Now Playing Tab
 - Microphone Button, Top Right: Use voice or other input methods to enter your search
