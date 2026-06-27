@@ -27,6 +27,14 @@ Check:
 - Apple Watch network connection
 - Open the **Choose Library** button and select **Rescan**
 
+## Premium Feature Error
+<p align="center">
+<img height="300" alt="Downloads_premium" src="https://github.com/user-attachments/assets/0c293f76-9f6d-4411-96db-12a9931aa773" />
+<img height="300" alt="screenshot_setting_sub_v2 1" src="https://github.com/user-attachments/assets/798759ff-da0e-4505-b3d5-3b99da332268" />
+
+</p>
+
+Some WatchAmp features, such as **Downloads** are restricted to **WatchAmp Premium** subscribers. Manage your subscription in **Settings ➜ Subscription** in your WatchAmp's watchOS app or on the **Subscription** page in the iPhone Companion App.
 
 ## Track Does Not Start
 
