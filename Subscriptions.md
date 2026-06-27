@@ -6,6 +6,9 @@ Free access allows up to five free song streams.
 
 When you reach the free limit, WatchAmp opens the subscription window or shows a prompt to subscribe.
 
+## Plex Pass
+WatchAmp does note require Plex Plex as Plex does not require Plex Pass for remote audio streaming, only video. See [https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) for more information.
+
 ## WatchAmp Premium
 
 WatchAmp Premium unlocks:
