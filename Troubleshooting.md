@@ -140,7 +140,7 @@ Only completed downloads appear in the local Downloads library.
 Try these steps:
 
 1. Keep Apple Watch near your iPhone or connected to WiFi.
-2. Try turning off your iPhone's Bluetooth in System -> Settings when downloading files. Do **not** just disable in **Control Center**.
+2. Try temporarily turning off your iPhone's Bluetooth in System -> Settings when downloading files. Do **not** just disable in **Control Center**.
 <p align="center">
 <img height="496" alt="iphone_bt_disabled" src="https://github.com/user-attachments/assets/84ca91b4-e88e-4b9f-8133-b495e1cc5c92" /> </p>
 
