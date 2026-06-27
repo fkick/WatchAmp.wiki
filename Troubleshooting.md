@@ -46,7 +46,7 @@ Check these items first:
 - The selected Plex library contains the track.
 - Try a downloaded track to separate network issues from playback issues.
 
-Make sure your Apple Watch has a good network connection either over WiFi or Celluar. Try enabling Transcoding in WatchAmp's settings at Settings ➜ General ➜ Transcoding for a better playback experience. Direct Play can be very bandwidth intensive and can sometimes starve watchOS network resources, especially on older devices.
+Make sure your Apple Watch has a good network connection either over WiFi or Celluar. Try enabling Transcoding in WatchAmp's settings at Settings ➜ Playback ➜ Transcode for a better playback experience. Direct Play can be very bandwidth intensive and can sometimes starve watchOS network resources, especially on older devices.
 
 ## No Sound
 <p align="center">
@@ -65,7 +65,7 @@ WatchAmp uses Apple Watch system volume. If the system route is muted or very lo
 
 Apple Watch natively supports AAC, MP3, Apple Lossless (ALAC), WAV, and AIFF audio codecs. Apple Watch does not support Direct Play for other formats like FLAC or OPUS. 
 
-To play these files, you can enable Transcoding in WatchAmp's settings at Settings ➜ General ➜ Transcoding.
+To play these files, you can enable Transcoding in WatchAmp's settings at Settings ➜ Playback ➜ Transcode.
 
 
 ## Playback Stops or Skips 
