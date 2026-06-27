@@ -35,8 +35,8 @@ When downloaded music is available, the Library screen can also show a Downloads
 
 ### Header Controls:
 <p align="center"> 
-<img height="119" alt="header_controls_2 1_library" src="https://github.com/user-attachments/assets/ed36ac00-2ba6-4da1-aeb1-6aa641d5fbd2" /> 
-<img height="119" alt="header_controls_2 1_libraryalt" src="https://github.com/user-attachments/assets/73a1c659-5dd4-4671-9a54-e4d9469afe53" />
+<img alt="header_controls_2 1_library" src="https://github.com/user-attachments/assets/ed36ac00-2ba6-4da1-aeb1-6aa641d5fbd2" /> 
+<img alt="header_controls_2 1_libraryalt" src="https://github.com/user-attachments/assets/73a1c659-5dd4-4671-9a54-e4d9469afe53" />
 </p>
 
 - Waveform Button, Top Left: Immediately return to Now Playing Tab (Only visible at top Library Level)
