@@ -90,6 +90,11 @@ Check:
 Restart the sign-in flow if the PIN expires.
 
 ## Server Does Not Appear
+<p align="center">
+<img alt="error_unable_to_reach_Server" src="https://github.com/user-attachments/assets/257e46b0-3909-406a-8117-e41db5419aeb" />
+</p>
+
+WatchAmp has a network connection but cannot see the Plex Server. 
 
 Check:
 
@@ -127,19 +132,27 @@ Check:
 Only completed downloads appear in the local Downloads library.
 
 ## Download Seems Stuck or Slow on WiFi
+<p align="center">
+<img alt="screenshot_downloads_v2 1" src="https://github.com/user-attachments/assets/3df8ecd5-c25f-4ccb-a125-a65ce7c238df" /> </p>
 
 Try these steps:
 
 1. Keep Apple Watch near your iPhone or connected to WiFi.
-2. Try turning off your iPhone's Bluetooth in System -> Settings when downloading files.
-2. Confirm the Plex server is reachable.
-3. Cancel the download and start it again.
-4. Free storage on Apple Watch if space is low.
-5. Restart WatchAmp if the screen does not update.
+2. Try turning off your iPhone's Bluetooth in System -> Settings when downloading files. Do **not** just disable in **Control Center**.
+<p align="center">
+<img height="496" alt="iphone_bt_disabled" src="https://github.com/user-attachments/assets/84ca91b4-e88e-4b9f-8133-b495e1cc5c92" /> </p>
+
+3. Confirm the Plex server is reachable.
+4. Cancel the download and start it again.
+5. Free storage on Apple Watch if space is low.
+6. Restart WatchAmp if the screen does not update.
 
 Sometimes watchOS will try to route network traffic over Bluetooth to a paired iPhone instead of WiFi. If your iPhone is nearby, this can cause your Apple Watch to download more slowly. Turning off your iPhone's Bluetooth in System -> Settings should force traffic over WiFi.
 
 ## Downloads Stuck At 0.0 MB
+<p align="center">
+<img alt="screenshot_download_stuck" src="https://github.com/user-attachments/assets/3d897edb-3702-46ce-b3e1-ebf37cf16560" /></p>
+
 
 WatchAmp prioritizes active streams over downloads and will pause downloads when bandwidth is needed for streaming playback or pre-caching of an upcoming track. Large format codecs, like ALAC, can put stress on watchOS's network resources, so downloads may progress slowly. To force downloads to continue, clear WatchAmp's play queue on the Queue tab.
 
