@@ -1,5 +1,31 @@
 Use this page when WatchAmp does not sign in, cannot find music, or playback does not work as expected.
 
+## No Plex Music Libraries
+<p align="center">
+<img height="300" alt="error_no_libraries_no_down" src="https://github.com/user-attachments/assets/07aeb70e-f8d6-49f1-8132-01ba237cd9f3" />
+<img height="300" alt="error_no_libraries_with_down" src="https://github.com/user-attachments/assets/a0e1c837-b790-4f37-937a-783392c6c0eb" /></p>
+
+WatchAmp will display the "No Music Libraries" screen when it cannot connect to a Plex server. If you are not connected to a Cellular or WiFi network, this message is to be expected. 
+
+If you have locally downloaded tracks, you can access them by clicking the orange **View Downloads** button. This will take you to your **On Device** library. 
+
+<p align="center">
+<img alt="screenshot_downloads_library_v2 1" src="https://github.com/user-attachments/assets/2e374bdd-e7d9-4ad9-93be-2ccaf7abfa17"</p>
+
+Once you reestablish network connectivity, you rescan for available libraries by clicking the **Choose Library** header button in the top right of the screen on the **No Music Libraries** or **Downloads Library** pages and selecting **Rescan** at the bottom of the prompt.
+
+<p align="center">
+<img height="300" alt="error_no_libraries_no_down" src="https://github.com/user-attachments/assets/07aeb70e-f8d6-49f1-8132-01ba237cd9f3" /> 
+<img height="300" height="514" alt="rescan_no_down" src="https://github.com/user-attachments/assets/3fc59dc8-b138-488d-8803-57e43083cab7" /> 
+<img height="300" alt="screenshot_downloads_library_v2 1" src="https://github.com/user-attachments/assets/2e374bdd-e7d9-4ad9-93be-2ccaf7abfa17" />
+<img height="300" alt="rescan_down" src="https://github.com/user-attachments/assets/031bc424-95e9-4b19-8b6a-cf43a205144f" />
+</p>
+
+Check: 
+- Apple Watch network connection
+- Open the **Choose Library** button and select **Rescan**
+
+
 ## Track Does Not Start
 
 Check these items first:
