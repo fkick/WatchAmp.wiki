@@ -4,7 +4,7 @@ WatchAmp has Free and Premium access.
 
 Free access allows up to five free song streams.
 
-When you reach a free limit, WatchAm opens the subscription window or shows a prompt to subscribe.
+When you reach the free limit, WatchAmp opens the subscription window or shows a prompt to subscribe.
 
 ## WatchAmp Premium
 
