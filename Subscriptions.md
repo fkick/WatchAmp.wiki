@@ -36,9 +36,9 @@ After purchase, WatchAmp refreshes subscription status automatically.
 4. Complete the purchase using the **Subscribe** button.
 
 
-## Manage a Subscription
+## Manage or Cancel a Subscription
 
-Subscriptions must be managed from your iPhone or from a non-Apple Watch device that has your Apple account.
+Subscriptions must be managed from your iPhone or from a non-Apple Watch device where you can access Apple's subscription management page your Apple account.
 
 ### iPhone Companion App
 <p align="center">
