@@ -1,6 +1,8 @@
 The WatchAmp companion app on iPhone helps you set up the watch app, review help content, and manage subscription access.
 
 ## Main Screens
+<p align="center">
+<img height="600" alt="iphone_companion_setup" src="https://github.com/user-attachments/assets/8c6a3e75-75e4-4c06-b39b-5ee8ca388def" /></p>
 
 - App Walkthrough: introduces WatchAmp and the setup process.
 - Setup Guide: helps get WatchAmp installed and ready on Apple Watch.
@@ -18,6 +20,7 @@ The WatchAmp companion app on iPhone helps you set up the watch app, review help
 7. Return to the companion FAQ if playback or setup problems occur.
 
 ## Subscription
+<p align="center"><img height="600" alt="iphone_companion_sub" src="https://github.com/user-attachments/assets/31b219aa-76b1-4d1a-b9ca-a889a034891a" /></p>
 
 Use the Subscription screen to:
 
@@ -37,6 +40,12 @@ If WatchAmp does not appear on Apple Watch:
 5. Check the Apple Watch app list again.
 
 ## When to Use the Companion App
+<p align="center">
+<img height="600" alt="iphone_companion_how" src="https://github.com/user-attachments/assets/72920d3b-a390-43ec-a512-00b1a32f64f9" />
+
+<img height="600" alt="iphone_companion_faq" src="https://github.com/user-attachments/assets/11b9e474-70db-4329-8c4a-50c151ccfc67" />
+</p>
+
 
 Use the iPhone companion app when:
 
