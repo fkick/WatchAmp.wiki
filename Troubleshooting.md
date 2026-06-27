@@ -166,6 +166,20 @@ Sometimes watchOS will try to route network traffic over Bluetooth to a paired i
 
 WatchAmp prioritizes active streams over downloads and will pause downloads when bandwidth is needed for streaming playback or pre-caching of an upcoming track. Large format codecs, like ALAC, can put stress on watchOS's network resources, so downloads may progress slowly. To force downloads to continue, clear WatchAmp's play queue on the Queue tab.
 
+## Cancelling Premium Subscription
+Subscriptions must be managed from your iPhone or from a non-Apple Watch device where you can access Apple's subscription management page your Apple account.
+
+### iPhone Companion App
+<p align="center">
+<img height="600" alt="iphone_companion_sub" src="https://github.com/user-attachments/assets/913f72a5-4419-4672-b1b0-f9bead6e7f00" />
+</p>
+
+Tap on **Manage Subscriptions** to open Apple subscription management to cancel your subscription.
+
+## Restore Purchases
+
+Use **Restore Purchases** in the subscription window if you already subscribed on the same Apple account but Premium access is not active.
+
 ## Quick Fix Checklist
 
 1. Connect Bluetooth headphones to Apple Watch.
