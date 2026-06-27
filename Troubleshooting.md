@@ -12,7 +12,7 @@ If you have locally downloaded tracks, you can access them by clicking the orang
 <p align="center">
 <img alt="screenshot_downloads_library_v2 1" src="https://github.com/user-attachments/assets/2e374bdd-e7d9-4ad9-93be-2ccaf7abfa17"</p>
 
-Once you reestablish network connectivity, you can rescan for available libraries by clicking the **Choose Library** header button in the top right of the screen on the **No Music Libraries** or **Downloads Library** pages and selecting **Rescan** at the bottom of the prompt.
+Once you reestablish network connectivity, you can rescan for available libraries by clicking the **Choose Library** header button in the top right of the screen on the **No Music Libraries** or **Downloads Library** pages and selecting **Rescan** at the bottom of the menu.
 
 <p align="center">
 <img height="300" alt="error_no_libraries_no_down" src="https://github.com/user-attachments/assets/07aeb70e-f8d6-49f1-8132-01ba237cd9f3" /> 
