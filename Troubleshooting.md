@@ -16,7 +16,9 @@ Once you reestablish network connectivity, you rescan for available libraries by
 
 <p align="center">
 <img height="300" alt="error_no_libraries_no_down" src="https://github.com/user-attachments/assets/07aeb70e-f8d6-49f1-8132-01ba237cd9f3" /> 
-<img height="300" height="514" alt="rescan_no_down" src="https://github.com/user-attachments/assets/3fc59dc8-b138-488d-8803-57e43083cab7" /> 
+<img height="300" height="514" alt="rescan_no_down" src="https://github.com/user-attachments/assets/3fc59dc8-b138-488d-8803-57e43083cab7" /> </p>
+
+<p align="center">
 <img height="300" alt="screenshot_downloads_library_v2 1" src="https://github.com/user-attachments/assets/2e374bdd-e7d9-4ad9-93be-2ccaf7abfa17" />
 <img height="300" alt="rescan_down" src="https://github.com/user-attachments/assets/031bc424-95e9-4b19-8b6a-cf43a205144f" />
 </p>
