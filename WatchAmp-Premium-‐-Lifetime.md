@@ -7,7 +7,7 @@ Free access allows up to five free song streams.
 When you reach the free limit, WatchAmp shows a prompt to purchase a WatchAmp Premium Lifetime License.
 
 ## Plex Pass
-WatchAmp does note require Plex Plex as Plex does not require Plex Pass for remote audio streaming, only video. See [https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) for more information.
+WatchAmp does not require Plex Plex as Plex does not require Plex Pass for remote audio streaming, only video. See [https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) for more information.
 
 ## WatchAmp Premium
 
@@ -24,7 +24,7 @@ If you previously purchased an **Annual** subscription plan, your license will a
 ## Purchase
 
 ### iPhone Companion App
-<p align="center"><img height="600" alt="Premium_Lifetime_companion" src="https://github.com/user-attachments/assets/6c0e1a26-2c70-4a14-8431-b59a2d573807" /></p>
+<p align="center"><img height="600" alt="Premium Lifetime iPhone" src="https://github.com/user-attachments/assets/6c0e1a26-2c70-4a14-8431-b59a2d573807" /></p>
 
 1. Visit the **Purchase** page.
 2. Select the **Buy Lifetime**, **Restore Purchase**, or **Redeem Code** options.
@@ -33,7 +33,8 @@ If you previously purchased an **Annual** subscription plan, your license will a
 After purchase, WatchAmp refreshes its status automatically.
 
 ### WatchAmp on watchOS
-<p align="center"><img  alt="screenshot_setting_sub_v2 1_alt" src="https://github.com/user-attachments/assets/9bbd2de8-24ad-4524-9d9d-d60fa753abd9" /></p>
+<p align="center"><img  alt="WatchOS Premium Lifetime" src="images/Settings-Premium.png" /></p>
+<p align="center"><img  alt="WatchOS Premium Lifetime" src="images/Settings-Premium-Active.png" /></p>
 
 1. Visiting the **Settings** page.
 2. Tap on **WatchAmp Premium**.
