@@ -1,5 +1,7 @@
 This page explains the main WatchAmp screens on Apple Watch.
 
+_NOTE: For watches running watchOS 10/11, "Long Press" controls are activated by taping on the item's Artwork on the left of the row._
+
 ## Main Tabs
 
 WatchAmp is organized around the things you do most often:
