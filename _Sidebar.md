@@ -10,4 +10,4 @@
 - [Complications & Widgets](Complications-&-Widgets)
 - [Settings & Storage](Settings-&-Storage)
 - [Troubleshooting](Troubleshooting)
-- [WatchAmp-Premium-‐-Lifetime](WatchAmp-Premium-‐-Lifetime)
+- [WatchAmp Premium Purchase](WatchAmp-Premium-‐-Lifetime)
