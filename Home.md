@@ -1,5 +1,15 @@
 # WatchAmp User Manual
-<p align="center"><img width="256" height="256" alt="WatchAmp Icon" src="https://github.com/user-attachments/assets/106d63cc-fc9a-4a14-8654-89fd8bc6abcb" /></p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Now Playing" src="images/Now_Playing.png" style="max-height: 500px;" /><br />
+    </td>
+     <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Audiobook Now Playing Screen" src="images/AudioBooks.png" style="max-height: 500px;" /><br />
+    </td>
+  </tr>
+</table>
 
 WatchAmp is a watchOS app for browsing Plex, Jellyfin, or Navidrome music and audiobook libraries and playing directly from Apple Watch. Its iPhone companion app helps with setup, server connections, purchases, and support.
 
