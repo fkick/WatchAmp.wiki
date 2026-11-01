@@ -24,7 +24,15 @@ If you previously purchased an **Annual** subscription plan, your license will a
 ## Purchase
 
 ### iPhone Companion App
-<p align="center"><img height="600" alt="Premium Lifetime iPhone" src="https://github.com/user-attachments/assets/6c0e1a26-2c70-4a14-8431-b59a2d573807" /></p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+   <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="WatchOS Premium Lifetime" src="images/Premium.png" style="max-height: 600px;" /><br />
+      <h5>WatchOS Premium Lifetime</h5>
+    </td>
+  </tr>
+</table>
 
 1. Visit the **Purchase** page.
 2. Select the **Buy Lifetime**, **Restore Purchase**, or **Redeem Code** options.
@@ -33,8 +41,19 @@ If you previously purchased an **Annual** subscription plan, your license will a
 After purchase, WatchAmp refreshes its status automatically.
 
 ### WatchAmp on watchOS
-<p align="center"><img  alt="WatchOS Premium Lifetime" src="images/Settings-Premium.png" /></p>
-<p align="center"><img  alt="WatchOS Premium Lifetime" src="images/Settings-Premium-Active.png" /></p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+   <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="WatchOS Premium Lifetime Inactive" src="images/Settings-Premium.png" style="max-height: 500px;" /><br />
+      <h5>WatchOS Premium Lifetime (Inactive)</h5>
+    </td>
+     <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="WatchOS Premium Lifetime Active" src="images/Settings-Premium-Active.png" style="max-height: 500px;" /><br />
+      <h5>WatchOS Premium Lifetime (Active)</h5>
+    </td>
+  </tr>
+</table>
 
 1. Visiting the **Settings** page.
 2. Tap on **WatchAmp Premium**.

@@ -1,11 +1,18 @@
-The WatchAmp companion app on iPhone helps you set up the watch app, login to Jellyfin servers, review help content, and purchase a WatchAmp Premium license.
+The WatchAmp companion app on iPhone helps you set up the watch app, connect Plex, Jellyfin, or Navidrome servers, review help content, purchase a WatchAmp Premium license, and send diagnostics to support.
 
 ## Main Screens
-<p align="center">
-<img height="600" alt="iPhone Companion Setup" src="images/iPhone_Companion_Setup.png" /></p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="iPhone Companion Setup" src="images/iPhone_Companion_Setup.png" style="max-height: 600px;" /><br />
+      <h5>iPhone Companion Setup</h5>
+    </td>
+  </tr>
+</table>
 
 - Setup: introduces WatchAmp and the setup process.
-- Servers: connect to your Plex or Jellyfin servers and see current WatchAmp connection status.
+- Servers: connect to Plex, Jellyfin, or Navidrome and see the current Apple Watch connection status.
 - How To Use: helps get WatchAmp installed and ready on Apple Watch.
 - FAQ: answers common setup, account, and playback questions.
 - Premium: shows purchase options and account status.
@@ -15,13 +22,21 @@ The WatchAmp companion app on iPhone helps you set up the watch app, login to Je
 1. Open WatchAmp Companion on iPhone.
 2. Review the Setup and How To Use.
 3. Confirm the watch app is installed on Apple Watch.
-4. If using Jellyfin, visit the Servers page and sign in to your Jellyfin server.
+4. Visit **Servers** to connect Plex, Jellyfin, or Navidrome if needed.
 5. Open WatchAmp on Apple Watch.
-6. Complete Plex or Jellyfin sign-in from the watch app.
+6. Complete Plex, Jellyfin, or Navidrome sign-in from the watch app.
 7. Return to the companion FAQ if playback or setup problems occur.
 
 ## Purchase
-<p align="center"><img height="600" alt="iPhone Purchase Screen" src="images/Premium.png" /></p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="iPhone Purchase Screen" src="images/Premium.png" style="max-height: 600px;" /><br />
+      <h5>iPhone Purchase Screen</h5>
+    </td>
+  </tr>
+</table>
 
 Use the Premium screen to:
 
@@ -41,19 +56,30 @@ If WatchAmp does not appear on Apple Watch:
 5. Check the Apple Watch app list again.
 
 ## When to Use the Companion App
-<p align="center">
-<img height="600" alt="iPhone How To" src="images/Servers_Login.png" />
 
-<img height="600" alt="iPhone How To" src="https://github.com/user-attachments/assets/72920d3b-a390-43ec-a512-00b1a32f64f9" />
-
-<img height="600" alt="iPhone FAQ" src="https://github.com/user-attachments/assets/11b9e474-70db-4329-8c4a-50c151ccfc67" />
-</p>
-
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Server Sign-In Screen" src="images/Servers_Login.png" style="max-height: 600px;" /><br />
+      <h5>Server Sign-In Screen</h5>
+    </td>
+     <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="iPhone How To" src="images/iPhone_How_to.png" style="max-height: 600px;" /><br />
+      <h5>How To Guide</h5>
+    </td>
+     <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="FAQ" src="images/iPhone_FAQ.png" style="max-height: 600px;" /><br />
+      <h5>FAQ</h5>
+    </td>
+  </tr>
+</table>
 
 Use the iPhone companion app when:
 
 - you are setting up WatchAmp for the first time
-- logging into a Jellyfin server
+- connecting or changing a Plex, Jellyfin, or Navidrome server
+- using Jellyfin or Navidrome username/password sign-in
+- using Quick Connect from the companion app
 - you need help installing the watch app
 - you want to manage purchases
 - you want to read the FAQ

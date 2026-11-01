@@ -1,40 +1,68 @@
 Use this guide to understand how playback, volume, and downloads work in WatchAmp.
 
-## Streaming From Plex & Jellyfin
-<p align="center"><img alt="Now Playing" src="https://github.com/user-attachments/assets/1cc6ad6b-9bce-493a-a324-b3f56997afad" /></p>
+## Streaming From Plex, Jellyfin, and Navidrome
 
-When your Plex or Jellyfin server is reachable, WatchAmp can stream music directly to Apple Watch. When streaming, WatchAmp will attempt to fast start music playback for supported codecs. If there is enough bandwidth and resources available, WatchAmp will then pre-cache upcoming tracks in the queue to ensure the best playback experience. 
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Now Playing" src="images/Now_Playing.png" style="max-height: 500px;" /><br />
+      <h5>Now Playing</h5>
+    </td>
+  </tr>
+</table>
+
+When your Plex, Jellyfin, or Navidrome server is reachable, WatchAmp can stream music and audiobooks directly to Apple Watch. When streaming, WatchAmp attempts to fast-start supported codecs. If bandwidth and resources are available, it then pre-caches upcoming queue items to improve playback.
 
 For best results:
 
 - keep Apple Watch connected to WiFi or cellular
 - connect Bluetooth headphones before starting playback
-- keep the Plex or Jellyfin server awake and reachable
+- keep the active server awake and reachable
 - enable Transcodes in WatchAmp's settings page
 - use downloads when you know the network will be unreliable
 
 ## Transcoding Audio
-<p align="center">
-<img  alt="Transcode Settings" src="https://github.com/user-attachments/assets/5a4152fc-d127-421e-942c-632cf4dc5e9e" /></p>
 
-Apple Watch natively supports AAC, MP3, Apple Lossless (ALAC), WAV, and AIFF audio codecs. Apple Watch does not support Direct Play for other formats like FLAC or OPUS. To play these files, you can enable Transcoding in WatchAmp's settings at Settings ➜ General ➜ Transcoding.
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Transcode Settings" src="images/Settings-Playback-Transcoding.png" style="max-height: 500px;" /><br />
+      <h5>Transcode Settings</h5>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-<img alt="Transcode Quality Settings" src="https://github.com/user-attachments/assets/7f6ac823-8fa2-42b6-89bf-0bc43829b713" /></p>
+Apple Watch supports common playable formats including AAC, MP3, Apple Lossless (ALAC), WAV, AIFF, M4A, M4B, and CAF. Direct Play may not work for other formats such as FLAC or OPUS. To play unsupported formats, enable Transcoding at **Settings ➜ Playback ➜ Transcode**.
 
-You can switch between 128 kbps and 256 kbps bitrates for transcodes in WatchAmp's Transcode Settings.
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Transcode Quality Settings" src="images/Settings-Transcode_Qual.png" style="max-height: 500px;" /><br />
+      <h5>Transcode Quality Settings</h5>
+    </td>
+  </tr>
+</table>
 
-_While WatchAmp does support Plex and Jellyfin Direct Play for Apple approved codecs, Direct Play can be very bandwidth intensive and can sometimes starve watchOS network resources, especially on older devices. It is highly recommended to leave Transcoding enabled for WatchAmp playback._
+You can switch between 128 kbps, 256 kbps, and 320 kbps transcode quality in WatchAmp's Playback settings.
+
+_While WatchAmp does support Plex, Jellyfin, and Navidrome Direct Play for Apple approved codecs, Direct Play can be very bandwidth intensive and can sometimes starve watchOS network resources, especially on older devices. It is highly recommended to leave Transcoding enabled for the best WatchAmp playback experience._
 
 ## Local Playback
 
-Downloaded tracks play from Apple Watch storage. Local playback is useful when you are away from your Plex or Jellyfin server, away from a reliable network, or in an area with poor cellular coverage.
+Downloaded tracks and audiobooks play from Apple Watch storage. Local playback is useful when you are away from the server, away from a reliable network, or in an area with poor cellular coverage.
 
 Some tracks may be prepared as a local playable file before playback. This can make difficult tracks more reliable on Apple Watch.
 
 ## Headphones and Speaker Playback
-<p align="center">
-<img alt="External Speaker Settings" src="https://github.com/user-attachments/assets/6eb4722d-cb21-4734-b7ef-87751e0cf6bf" /></p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Speaker Settings" src="images/Settings-Bluetooth-Speaker.png" style="max-height: 500px;" /><br />
+      <h5>Bluetooth & Speaker Settings</h5>
+    </td>
+  </tr>
+</table>
 
 Bluetooth headphones are recommended for music playback from Apple Watch. watchOS may require or strongly prefer a Bluetooth audio route for long-form audio. Not all Apple Watches support playback over their external speaker.
 
@@ -46,8 +74,15 @@ If playback does not start:
 4. Try a downloaded track if streaming still does not start.
 
 ## Volume
-<p align="center">
-<img alt="Volume HUD" src="https://github.com/user-attachments/assets/471983de-d3f4-4e6f-97e5-14865e047d47" /></p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Volume HUD" src="images/Vol_Hud.png" style="max-height: 500px;" /><br />
+      <h5>Volume HUD</h5>
+    </td>
+  </tr>
+</table>
 
 Use the Digital Crown or headphone controls to change volume.
 
@@ -60,30 +95,50 @@ Downloads provide a local playback option.
 Downloaded files are useful when:
 
 - you expect to be offline
-- the Plex or Jellyfin server may not be reachable
+- the active server may not be reachable
 - streaming is unreliable
 - you want to reduce startup delays for specific tracks
 
 _Downloading to Apple Watch can be a slow process, especially if the Apple Watch is paired with a nearby iPhone. It is recommended to completely disable BlueTooth on the paired iPhone in Settings -> Bluetooth and make sure your Apple Watch is connected to WiFi for the best download experience. Extensive downloading may also drain the Apple Watch battery during the download process._
 
 ## Downloads Library
-<p align="center"><img alt="Choose Library" src="https://github.com/user-attachments/assets/5babc660-9992-4f3c-acf2-ea140d96b957" /></p>
 
-When completed local downloads exist, WatchAmp can expose a Downloads library in the Library flow.
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Choose Library" src="images/On_Device_books_music.png" style="max-height: 500px;" /><br />
+      <h5>Choose Library</h5>
+    </td>
+  </tr>
+</table>
 
-The Downloads library can include:
+When completed local downloads exist, WatchAmp can expose a Downloads library for **Music** and **Audiobooks** in the Library flow.
+
+The **Downloads Music** library can include:
 
 - Artists
 - Albums
 - Playlists
 - All Downloads
 
-If all downloaded music is removed, the Downloads library will no longer appear.
+The **Downloads Books** library can include:
+
+- Authors
+- Books
+- All Downloads
+
+If all downloaded content is removed, the Downloads libraries will no longer appear.
 
 ## Managing Downloads
 
-<p align="center">
-<img alt="Downloads Queue" src="https://github.com/user-attachments/assets/3df8ecd5-c25f-4ccb-a125-a65ce7c238df" /> </p>
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Downloads Queue" src="images/Downloads.png" style="max-height: 500px;" /><br />
+      <h5>Downloads Queue</h5>
+    </td>
+  </tr>
+</table>
 
 Use the Downloads screen to:
 
