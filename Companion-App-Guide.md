@@ -5,7 +5,7 @@ The WatchAmp companion app on iPhone helps you set up the watch app, connect Ple
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
     <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="iPhone Companion Setup" src="images/iPhone_Companion_Setup.png" style="max-height: 300px;" /><br />
+      <img alt="iPhone Companion Setup" src="images/iPhone_Companion_Setup.png" style="max-height: 600px;" /><br />
       <h5>iPhone Companion Setup</h5>
     </td>
   </tr>
