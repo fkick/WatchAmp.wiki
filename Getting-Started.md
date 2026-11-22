@@ -153,7 +153,7 @@ NOTE: Navidrome Quick Connect is experimental. It requires Navidrome's Jellyfin 
       <h5>Navidrome Sign-In</h5>
     </td>
     <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Jellyfin Quick Connect on Phone" src="images/Servers_Nav_QC.png" style="max-height: 600px;" /><br />
+      <img alt="Jellyfin Quick Connect on Phone" src="images/Servers_Nav_QC.png" style="max-height: 500px;" /><br />
       <h5>Navidrome Quick Connect</h5>
     </td>
   </tr>
