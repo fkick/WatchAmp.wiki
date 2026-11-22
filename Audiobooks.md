@@ -1,6 +1,8 @@
 # Audiobooks
 
-WatchAmp can browse, stream, download, and resume audiobooks from supported Plex, Jellyfin, and Navidrome libraries. Audiobook support is still considered to be in **beta** and may have some unexpected playback issues.
+WatchAmp can browse, stream, download, and resume audiobooks from supported Plex, Jellyfin, Navidrome, and Audiobookshelf libraries. Audiobook support is still considered to be in **beta** and may have some unexpected playback issues. 
+
+_NOTE: Due to both watchOS and Audiobookshelf transcode limitations for downloaded content, Audiobooks with EAC3 codec media cannot be downloaded to WatchAmp form an Audiobookshelf server. Please either preconvert to AAC/MP3 or use Plex/Navidrome/Jellyfin for EAC3 audiobooks.__
 
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
@@ -31,7 +33,7 @@ When a library has the **Audiobook Library** setting enabled, Library Hub names 
 
 Turning off the **Audiobook Library** setting will revert the library to a Music library and album display and labels will return. Single **Books** will revert to albums with multiple tracks, etc.
 
-Jellyfin **Book** type libraries, and libraries named as "Book", "Books", or "Audiobooks" from any media server will automatically enable this **Audiobook Library** setting on first use. 
+Jellyfin **Book** type libraries, and libraries named as "Book", "Books", or "Audiobooks" from any media server will automatically enable this **Audiobook Library** setting on first use. All Audiobookshelf libraries will default ot the **Audiobook** library type.
 
 When there is locally downloaded content from Music and Audiobook libraries on the watch, WatchAmp will now split the content into **Downloaded Music** and **Downloaded Books** libraries.
 
@@ -95,9 +97,11 @@ When a user long presses on an audiobook file, they are presented with the follo
 
 ## Chapters
 
-Chapter availability depends on the server and the source file metadata. WatchAmp will attempt to read embedded chapters in M4B Audiobook files and MP3 file that contain ID3 metadata with Overdrive Chapter Markers. If no embedded chapters are available, WatchAmp may use a book's individual Parts as navigable sections.
+Chapter availability depends on the server and the source file metadata. WatchAmp will attempt to read embedded chapters in M4B Audiobook files and MP3 files that contain ID3 metadata with Overdrive Chapter Markers. If no embedded chapters are available, WatchAmp may use a book's individual Parts as navigable sections.
 
 Unfortunately, Plex strips out Overdrive Chapter Marker ID3 tags, so Overdrive Chapter Marker ID3 is only available on Jellyfin and Navidrome hosted libraries. With Plex servers, WatchAmp always treats the individual part files as chapters for MP3 Audiobooks.
+
+For Audiobookshelf libraries, WatchAmp will use the chapters provided by the server.
 
 ## Offline Audiobooks
 

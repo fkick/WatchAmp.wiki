@@ -1,6 +1,6 @@
 Use this page when WatchAmp does not sign in, cannot find music, or playback does not work as expected.
 
-## No Plex, Jellyfin, or Navidrome Libraries
+## No Plex, Jellyfin, Navidrome, or Audiobookshelf Libraries
 
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
@@ -15,7 +15,7 @@ Use this page when WatchAmp does not sign in, cannot find music, or playback doe
   </tr>
 </table>
 
-WatchAmp displays the "No Music Libraries" screen when it cannot connect to the active Plex, Jellyfin, or Navidrome server. If you are not connected to cellular or Wi-Fi, this message is expected.
+WatchAmp displays the "No Music Libraries" screen when it cannot connect to the active Plex, Jellyfin, Navidrome, Audiobookshelf server. If you are not connected to cellular or Wi-Fi, this message is expected.
 
 If you have locally downloaded tracks, you can access them by clicking the orange **View Downloads** button. This will take you to your **On Device** library. 
 
@@ -123,6 +123,19 @@ Check:
 - the **Speaker Playback** setting is enabled in WatchAmps's settings. 
 
 Not all Apple Watches support external speaker playback for music. If audio does not play through the watch speaker, connect headphones and start the track again.
+
+## Unable to download E-AC3 audiobooks from Audiobookshelf
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+   <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="E-AC-3 Download Error" src="images/eac3download_error.png" style="max-height: 500px;" /><br />
+      <h5>E-AC-3 Download Error with Audiobookshelf</h5>
+    </td>
+  </tr>
+</table>
+
+Currently, Audiobookshelf servers do not support transcoding media for downloaded content, only streaming content. As watchOS does not support direct play of E-AC-3 media content, E-AC-3 downloads are unavailable from Audiobookshelf. Please stream or preconvert these titles to another format instead.
 
 ## Codec Unsupported Notice
 

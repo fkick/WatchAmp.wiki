@@ -1,4 +1,4 @@
-The WatchAmp companion app on iPhone helps you set up the watch app, connect Plex, Jellyfin, or Navidrome servers, review help content, purchase a WatchAmp Premium license, and send diagnostics to support.
+The WatchAmp companion app on iPhone helps you set up the watch app, connect Plex, Jellyfin, Navidrome, Audiobookshelf servers, review help content, purchase a WatchAmp Premium license, and send diagnostics to support.
 
 ## Main Screens
 
@@ -12,7 +12,7 @@ The WatchAmp companion app on iPhone helps you set up the watch app, connect Ple
 </table>
 
 - Setup: introduces WatchAmp and the setup process.
-- Servers: connect to Plex, Jellyfin, or Navidrome and see the current Apple Watch connection status.
+- Servers: connect to Plex, Jellyfin, Navidrome, or Audiobookshelf and see the current Apple Watch connection status.
 - How To Use: helps get WatchAmp installed and ready on Apple Watch.
 - FAQ: answers common setup, account, and playback questions.
 - Premium: shows purchase options and account status.
@@ -22,9 +22,9 @@ The WatchAmp companion app on iPhone helps you set up the watch app, connect Ple
 1. Open WatchAmp Companion on iPhone.
 2. Review the Setup and How To Use.
 3. Confirm the watch app is installed on Apple Watch.
-4. Visit **Servers** to connect Plex, Jellyfin, or Navidrome if needed.
+4. Visit **Servers** to connect Plex, Jellyfin, Navidrome, or Audiobookshelf if needed.
 5. Open WatchAmp on Apple Watch.
-6. Complete Plex, Jellyfin, or Navidrome sign-in from the watch app.
+6. Complete Plex, Jellyfin, Navidrome, or Audiobookshelf sign-in from the watch app.
 7. Return to the companion FAQ if playback or setup problems occur.
 
 ## Purchase

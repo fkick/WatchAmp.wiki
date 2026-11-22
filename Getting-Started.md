@@ -4,7 +4,7 @@ Use this guide the first time you set up WatchAmp.
 
 - Apple Watch paired with your iPhone.
 - WatchAmp installed on Apple Watch.
-- A Plex, Jellyfin, or Navidrome account with access to a compatible server.
+- A Plex, Jellyfin, Navidrome, or Audiobookshelf account with access to a compatible server.
 - At least one music or audiobook library on that server.
 - Bluetooth headphones for Apple Watch playback.
 - WiFi or cellular access when streaming.
@@ -117,7 +117,7 @@ You can connect Jellyfin on Apple Watch with **Quick Connect**, or use the iPhon
 
 _No Jellyfin usernames or passwords are stored or transfered between iPhone and Apple Watch. Only the token provided by the Jellyfin server after authentication is transfered to the Apple Watch._
 
-## Connect Navidrome
+## Sign In to Navidrome
 
 You can connect Navidrome on Apple Watch using **Quick Connect** and the **Navidrome Jellyfin API**, or use the iPhone companion app.
 
@@ -164,6 +164,47 @@ NOTE: Navidrome Quick Connect is experimental. It requires Navidrome's Jellyfin 
 3. Choose **Password** and enter your username and password, or choose **Quick Connect** if your server has Navidrome's Jellyfin API enabled.
 4. Complete the connection and wait for the credentials to be sent to Apple Watch.
 
+## Sign In to Audiobookshelf
+
+You can connect Audiobookshelf on Apple Watch or through the use of the iPhone companion app.
+
+
+### Apple Watch Sign In
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Watch Sign-In Options" src="images/Watch_SignIn_Plex.png" style="max-height: 500px;" /><br />
+      <h5>Watch Sign-In Options</h5>
+    </td>
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Audiobookshelf Sign In on Watch" src="images/Watch_SignIn_ABS.png" style="max-height: 500px;" /><br />
+      <h5>Audiobookshelf Sign In</h5>
+    </td>
+  </tr>
+</table>
+
+1. On Apple Watch, choose **Sign In with Audiobookshelf**.
+2. Enter the Audiobookshelf server URL, including **http://** or **https://**.
+3. Next, enter your server's username and password and then click **Sign In**
+
+
+### iPhone Companion App
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none; background: none;">
+    <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Audiobookshelf Sign In" src="images/Servers_ABS.png" style="max-height: 600px;" /><br />
+      <h5>Audiobookshelf Sign In</h5>
+    </td>
+  </tr>
+</table>
+
+1. Open **Servers** and choose **Audiobookshelf**.
+2. Enter the Audiobookshelf server URL, including **http://** or **https://**.
+3. Next, enter your server's username and password and then click **Connect Audiobookshelf**
+4. Complete the connection and wait for the credentials to be sent to Apple Watch.
+
 ## Select a Server
 
 After sign-in, WatchAmp shows Plex, Jellyfin, Navidrome servers available to your account. You can only connect to one media server at a time.
@@ -180,7 +221,7 @@ After sign-in, WatchAmp shows Plex, Jellyfin, Navidrome servers available to you
 1. Choose the reachable active server.
 2. Wait for WatchAmp to load your libraries.
 
-## Select a Music Library
+## Select a Music or Audiobooks Library
 
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
@@ -201,7 +242,7 @@ After sign-in, WatchAmp shows Plex, Jellyfin, Navidrome servers available to you
     </td>
 </table>
 
-2. Choose a music library.
+2. Choose a music or audiobook library.
 
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
