@@ -153,7 +153,7 @@ NOTE: Navidrome Quick Connect is experimental. It requires Navidrome's Jellyfin 
       <h5>Navidrome Sign-In</h5>
     </td>
     <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Jellyfin Quick Connect on Phone" src="images/Servers_Nav_QC.png" style="max-height: 500px;" /><br />
+      <img alt="Jellyfin Quick Connect on Phone" src="images/Servers_Nav_QC.png" style="max-height: 600px;" /><br />
       <h5>Navidrome Quick Connect</h5>
     </td>
   </tr>
@@ -194,7 +194,7 @@ You can connect Audiobookshelf on Apple Watch or through the use of the iPhone c
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
     <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Audiobookshelf Sign In" src="images/Servers_ABS.png" style="max-height: 600px;" /><br />
+      <img alt="Audiobookshelf Sign In" src="images/Servers_ABS.png" style="max-height: 400px;" /><br />
       <h5>Audiobookshelf Sign In</h5>
     </td>
   </tr>
