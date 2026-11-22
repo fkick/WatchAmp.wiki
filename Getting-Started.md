@@ -194,7 +194,7 @@ You can connect Audiobookshelf on Apple Watch or through the use of the iPhone c
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
     <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Audiobookshelf Sign In" src="images/Servers_ABS.png" style="max-height: 600px;" /><br />
+      <img alt="Audiobookshelf Sign In" src="images/Servers_ABS.png" width="300" /><br />
       <h5>Audiobookshelf Sign In</h5>
     </td>
   </tr>
